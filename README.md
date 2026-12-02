@@ -110,17 +110,23 @@ solicitation and contract numbers, which attachment to read, contractor
 names or UEIs, and, for
 capability matching, the capability statement text you provide.
 
-- BidOpps AI uses those inputs to answer the call and does not store them.
-  It records which tool was called, when, how many units it used, how
-  long it took, whether it succeeded, how many results it returned, and
-  which filter names were used (never their values), against your
-  account.
+- BidOpps AI uses those inputs to answer the call. By default, BidOpps AI
+  keeps connector inputs, including search words, filters and pasted
+  capability statements, and a short record of tool results in its own
+  Cloudflare database to improve its search and answers. Saved history has
+  no automatic expiry. On your account page, choose Manage search history
+  to turn off future saves, omit capability statements or delete saved
+  history. The connector does not receive Claude's final answer.
+- It also records which tool was called, when, how many units it used, how
+  long it took, whether it succeeded and how many results it returned,
+  against your account.
 - When an incumbent analysis needs a contractor's location, the BidOpps AI
   server looks up that contractor's UEI in USAspending.gov's public API.
 - When you read an attachment BidOpps AI hasn't read yet, the server
   downloads it from SAM.gov's public download link, with a request that
   names BidOpps AI, not you.
-- Your account holds your email address and usage counts.
+- Your account holds your email address, usage counts and, unless you turn
+  it off, your saved search history.
 
 Nothing is stored on your device by the plugin. The full privacy policy is
 at https://bidoppsai.com/privacy.html and the terms at
