@@ -1,0 +1,20 @@
+{
+  "name": "bidopps",
+  "displayName": "BidOpps AI",
+  "version": "1.1.0",
+  "description": "Find, read and qualify Federal contract opportunities with a former Contracting Officer's judgment: search SAM.gov notices, size up the incumbent, decide bid or no-bid, and answer sources sought notices. Connects to the BidOpps AI server for SAM.gov and USAspending data.",
+  "author": {
+    "name": "BidOpps AI",
+    "email": "support@bidoppsai.com",
+    "url": "https://bidoppsai.com"
+  },
+  "homepage": "https://bidoppsai.com/setup.html",
+  "repository": "https://github.com/bidoppsai/bidopps-plugin",
+  "license": "MIT",
+  "keywords": ["govcon", "federal-contracting", "sam-gov", "usaspending", "capture", "business-development", "proposals"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://bidoppsai.com/setup.html",
+  "supportUrl": "https://bidoppsai.com/setup.html#troubleshooting",
+  "privacyPolicyUrl": "https://bidoppsai.com/privacy.html",
+  "termsOfServiceUrl": "https://bidoppsai.com/terms.html"
+}

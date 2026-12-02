@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bidopps": {
+      "type": "http",
+      "url": "https://bidoppsai.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "bidopps",
+  "description": "The BidOpps AI plugin: Federal contract opportunities in Claude.",
+  "owner": {
+    "name": "BidOpps AI",
+    "email": "support@bidoppsai.com"
+  },
+  "plugins": [
+    {
+      "name": "bidopps",
+      "source": "./",
+      "version": "1.1.0",
+      "description": "Find, read and qualify Federal contract opportunities with a former Contracting Officer's judgment, on SAM.gov and USAspending data."
+    }
+  ]
+}
